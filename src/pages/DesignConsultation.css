@@ -1,0 +1,124 @@
+.consult-hero__title {
+  font-size: 72px;
+}
+
+.consult-reassurance {
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 28px var(--gutter);
+}
+
+.consult-reassurance li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 12px;
+  color: var(--midnight);
+}
+
+.consult-process {
+  padding-top: 100px;
+  padding-bottom: 100px;
+}
+
+.consult-aside {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.consult-alt {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 26px;
+}
+
+.consult-alt__title {
+  font-family: var(--font-serif);
+  font-size: 30px;
+  color: var(--midnight);
+}
+
+.consult-alt__btn {
+  justify-content: space-between;
+}
+
+.consult-alt .btn + .btn {
+  margin-top: -10px;
+}
+
+.consult-paths {
+  display: flex;
+  align-items: center;
+  gap: 80px;
+  padding-top: 90px;
+  padding-bottom: 90px;
+}
+
+.consult-paths__cards {
+  display: flex;
+  flex: 1 1 0;
+  gap: 18px;
+  min-width: 0;
+}
+
+.consult-path {
+  display: flex;
+  flex: 1 1 0;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 220px;
+  padding: 26px;
+  background: var(--ivory);
+  transition: background-color 0.2s ease;
+}
+
+.consult-path:hover {
+  background: var(--white);
+}
+
+.consult-path__copy {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.consult-path__title {
+  font-family: var(--font-serif);
+  font-size: 28px;
+  color: var(--midnight);
+}
+
+@media (max-width: 1199px) {
+  .consult-paths {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 40px;
+  }
+}
+
+@media (max-width: 767px) {
+  .consult-hero__title {
+    font-size: 46px;
+  }
+  .consult-reassurance {
+    flex-direction: column;
+    gap: 12px;
+  }
+  .consult-process {
+    padding-top: 64px;
+    padding-bottom: 64px;
+  }
+  .consult-paths {
+    padding-top: 64px;
+    padding-bottom: 64px;
+  }
+  .consult-paths__cards {
+    flex-direction: column;
+  }
+  .consult-path {
+    height: 180px;
+  }
+}

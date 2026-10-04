@@ -1,0 +1,173 @@
+.pd-hero {
+  --hero-h: 790px;
+  --hero-pt: 54px;
+  --hero-pb: 66px;
+  --ov-from: 0.84;
+  --ov-via: 0.21;
+  --ov-to: 0.06;
+  --ov-via-at: 65%;
+}
+
+.pd-hero .eyebrow a:hover {
+  color: var(--white);
+}
+
+.pd-hero__copy {
+  gap: 18px;
+  max-width: 860px;
+}
+
+.pd-hero__title {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  font-size: 74px;
+  line-height: 0.98;
+}
+
+.pd-hero__tag {
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--turquoise-soft);
+}
+
+.pd-hero__location {
+  font-size: 15px;
+}
+
+.pd-intro {
+  display: flex;
+  gap: 100px;
+  padding-top: 110px;
+  padding-bottom: 110px;
+}
+
+.pd-summary {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  width: 330px;
+  flex-shrink: 0;
+}
+
+.pd-summary__list {
+  font-size: 13px;
+  line-height: 1.8;
+  color: var(--muted);
+}
+
+.pd-intro__copy {
+  display: flex;
+  flex: 1 1 0;
+  flex-direction: column;
+  gap: 24px;
+  min-width: 0;
+}
+
+.pd-intro__title {
+  max-width: 740px;
+  font-family: var(--font-serif);
+  font-weight: 400;
+  font-size: 54px;
+  line-height: 1.06;
+  color: var(--midnight);
+}
+
+.pd-intro__text {
+  max-width: 760px;
+  font-size: 16px;
+  line-height: 1.8;
+  color: var(--muted);
+}
+
+.pd-story {
+  padding: 0 var(--gutter) 110px;
+}
+
+.pd-narrative {
+  gap: 52px;
+  padding: 44px 0;
+}
+
+.pd-narrative__heading {
+  display: flex;
+  flex: 0 0 360px;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.pd-narrative__title {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  font-size: 36px;
+  color: var(--midnight);
+}
+
+.pd-narrative__text {
+  flex: 1 1 0;
+  min-width: 0;
+  font-size: 15px;
+  line-height: 1.8;
+  color: var(--muted);
+}
+
+.pd-details {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+@media (max-width: 1199px) {
+  .pd-intro {
+    flex-direction: column;
+    gap: 40px;
+  }
+  .pd-narrative__heading {
+    flex-basis: 260px;
+  }
+}
+
+@media (max-width: 767px) {
+  .pd-hero {
+    --hero-h: 620px;
+  }
+  .pd-hero .hero__marker {
+    flex-direction: column;
+  }
+  .pd-hero__title {
+    font-size: 46px;
+  }
+  .pd-intro {
+    padding-top: 64px;
+    padding-bottom: 64px;
+  }
+  .pd-summary {
+    width: 100%;
+  }
+  .pd-intro__title {
+    font-size: 36px;
+  }
+  .pd-intro__text {
+    font-size: 14px;
+  }
+  .pd-story {
+    padding-bottom: 64px;
+  }
+  .pd-narrative {
+    gap: 10px;
+    padding: 28px 0;
+  }
+  .pd-narrative__heading {
+    flex-basis: 100%;
+  }
+  .pd-narrative__title {
+    font-size: 28px;
+  }
+  .pd-narrative__text {
+    flex-basis: 100%;
+    font-size: 14px;
+  }
+  .pd-details > .grid {
+    gap: 16px;
+  }
+}

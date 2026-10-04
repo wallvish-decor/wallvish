@@ -1,0 +1,111 @@
+.story-hero__cta {
+  align-self: flex-start;
+}
+
+.story-philosophy {
+  padding-top: 120px;
+  padding-bottom: 120px;
+}
+
+.story-philosophy__pair {
+  flex: 1 1 0;
+  width: auto;
+}
+
+.story-library {
+  width: 650px;
+  min-height: 680px;
+}
+
+.story-narrative {
+  display: flex;
+  flex: 1 1 0;
+  flex-direction: column;
+  gap: 28px;
+  min-width: 0;
+  padding: 90px 72px 90px 78px;
+}
+
+.story-narrative .btn {
+  align-self: flex-start;
+}
+
+.story-placeholder::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(9, 38, 74, 0.18);
+}
+
+.story-placeholder .media__label {
+  z-index: 1;
+}
+
+.story-approach__imagery {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  width: 560px;
+  flex-shrink: 0;
+}
+
+.story-approach__details {
+  display: flex;
+  gap: 18px;
+}
+
+.story-approach__details > * {
+  flex: 1 1 0;
+}
+
+.story-craft {
+  display: flex;
+  align-items: flex-end;
+  gap: 18px;
+}
+
+.story-craft > * {
+  width: 420px;
+  flex: 0 1 420px;
+}
+
+@media (max-width: 1199px) {
+  .story-library {
+    width: 100%;
+    min-height: 480px;
+  }
+  .story-narrative {
+    padding: var(--section-y) var(--gutter);
+  }
+  .story-approach__imagery {
+    width: 100%;
+  }
+  .story-philosophy__pair {
+    height: 560px;
+  }
+}
+
+@media (max-width: 767px) {
+  .story-philosophy {
+    padding-top: 64px;
+    padding-bottom: 64px;
+  }
+  .story-philosophy__pair {
+    height: 410px;
+    flex: none;
+  }
+  .story-library {
+    min-height: 360px;
+  }
+  .story-narrative {
+    gap: 24px;
+  }
+  .story-craft {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .story-craft > * {
+    width: 100%;
+    flex-basis: auto;
+  }
+}

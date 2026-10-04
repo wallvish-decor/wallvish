@@ -1,0 +1,140 @@
+.btn {
+  --sweep: var(--turquoise);
+  --sweep-text: var(--midnight);
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  height: 52px;
+  padding: 0 24px;
+  border: 1px solid transparent;
+  overflow: hidden;
+  isolation: isolate;
+  font-family: var(--font-sans);
+  font-size: 13px;
+  font-weight: 500;
+  line-height: normal;
+  white-space: nowrap;
+  flex-shrink: 0;
+  cursor: pointer;
+  transition: color 0.3s ease, border-color 0.3s ease, transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+/* Colour fill that sweeps in from the left on hover / keyboard focus */
+.btn::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: var(--sweep);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.btn:hover,
+.btn:focus-visible {
+  color: var(--sweep-text);
+  border-color: var(--sweep);
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px rgba(9, 38, 74, 0.18);
+}
+
+.btn:hover::before,
+.btn:focus-visible::before {
+  transform: scaleX(1);
+}
+
+.btn:active {
+  transform: translateY(0);
+  box-shadow: 0 4px 10px rgba(9, 38, 74, 0.14);
+}
+
+.btn__icon {
+  width: 15px;
+  height: 15px;
+  flex-shrink: 0;
+  transition: transform 0.25s ease;
+}
+
+.btn:hover .btn__icon,
+.btn:focus-visible .btn__icon {
+  transform: translate(3px, -3px);
+}
+
+.btn img {
+  transition: filter 0.3s ease;
+}
+
+.btn--navy {
+  background: var(--midnight);
+  color: var(--white);
+}
+
+.btn--ivory {
+  --sweep: var(--midnight);
+  --sweep-text: var(--white);
+  background: var(--ivory);
+  color: var(--midnight);
+}
+
+.btn--outline {
+  --sweep: var(--ivory);
+  --sweep-text: var(--midnight);
+  background: transparent;
+  border-color: var(--ivory);
+  color: var(--white);
+}
+
+.btn--whatsapp {
+  --sweep: #145c4a;
+  --sweep-text: var(--white);
+  background: var(--whatsapp);
+  color: var(--white);
+}
+
+.btn--line {
+  --sweep: var(--midnight);
+  --sweep-text: var(--white);
+  background: var(--ivory);
+  border-color: var(--midnight);
+  color: var(--midnight);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .btn,
+  .btn::before,
+  .btn__icon {
+    transition: none;
+  }
+  .btn:hover,
+  .btn:focus-visible {
+    transform: none;
+  }
+}
+.btn-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+@media (max-width: 767px) {
+  .btn {
+    padding: 0 20px;
+    font-size: 12px;
+    font-weight: 600;
+  }
+
+  .btn--block-mobile {
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .btn-group {
+    flex-direction: column;
+    gap: 9px;
+    width: 100%;
+  }
+}
+

@@ -1,0 +1,156 @@
+.footer {
+  display: flex;
+  flex-direction: column;
+  gap: 54px;
+  padding: 72px var(--gutter) 34px;
+  background: var(--midnight);
+}
+
+.footer__contents {
+  display: flex;
+  gap: 52px;
+}
+
+.footer__brand {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  width: 350px;
+  flex-shrink: 0;
+}
+
+.footer__logo {
+  width: 240px;
+}
+
+.footer__address {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-style: normal;
+  font-size: 13px;
+  line-height: 1.7;
+  color: var(--beige);
+}
+
+.footer__address a:hover {
+  color: var(--turquoise);
+}
+
+.footer__col .socials {
+  margin-top: 4px;
+}
+
+.footer__logo img {
+  width: 100%;
+  height: auto;
+}
+
+.footer__tagline {
+  font-family: var(--font-serif);
+  font-size: 32px;
+  color: var(--white);
+}
+
+.footer__about {
+  font-size: 13px;
+  line-height: 1.7;
+  color: var(--beige);
+}
+
+.footer__col {
+  display: flex;
+  flex: 1 1 0;
+  flex-direction: column;
+  gap: 13px;
+  min-width: 0;
+  font-size: 12px;
+  color: var(--beige);
+}
+
+.footer__col a:hover {
+  color: var(--turquoise);
+}
+
+.footer__heading {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--turquoise);
+}
+
+.footer__legal {
+  /* keep clear of the floating chat + WhatsApp buttons */
+  padding-right: 84px;
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding-top: 24px;
+  border-top: 1px solid var(--navy);
+  font-size: 10px;
+  color: var(--beige);
+}
+
+.footer__legal-links {
+  display: flex;
+  gap: 24px;
+}
+
+.footer__legal-links a:hover {
+  color: var(--turquoise);
+}
+
+.footer__address {
+  margin-top: 6px;
+}
+
+@media (max-width: 1199px) {
+  .footer__contents {
+    flex-wrap: wrap;
+  }
+  .footer__brand {
+    width: 100%;
+  }
+}
+
+@media (max-width: 767px) {
+  .footer {
+    gap: 38px;
+    padding: 50px var(--gutter) 28px;
+  }
+  .footer__contents {
+    flex-direction: column;
+    gap: 38px;
+  }
+  .footer__brand {
+    gap: 15px;
+  }
+  .footer__logo {
+    width: 210px;
+  }
+  .footer__tagline {
+    font-size: 30px;
+  }
+  .footer__about {
+    font-size: 12px;
+  }
+  .footer__col {
+    gap: 12px;
+    font-size: 13px;
+  }
+  .footer__heading {
+    font-size: 10px;
+  }
+  .footer__legal {
+    flex-direction: column;
+    gap: 10px;
+    padding-top: 20px;
+    font-size: 9px;
+  }
+  .footer__legal-links a + a::before {
+    content: '· ';
+  }
+  .footer__legal-links {
+    gap: 4px;
+  }
+}
