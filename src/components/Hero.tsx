@@ -4,10 +4,13 @@ import { TitleLines } from './SectionIntro';
 
 const videos = import.meta.glob('../assets/videos/*.mp4', { eager: true, import: 'default' }) as Record<string, string>;
 
-/** Background hero video by page name (src/assets/videos/<name>.mp4). Swap a file to change a page's video. */
+/**
+ * Background hero video. Uses src/assets/videos/<name>.mp4 when a page has its own video,
+ * otherwise the shared src/assets/videos/default.mp4. To give a page its own video, add <name>.mp4.
+ */
 export function HeroVideo({ name }: { name: string }) {
-  const src = videos[`../assets/videos/${name}.mp4`];
-  if (!src) throw new Error(`Missing hero video: ${name}`);
+  const src = videos[`../assets/videos/${name}.mp4`] ?? videos['../assets/videos/default.mp4'];
+  if (!src) throw new Error('Missing hero video: add src/assets/videos/default.mp4');
   const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   return <video className="hero-video" src={src} autoPlay={!reduceMotion} muted loop playsInline preload="auto" aria-hidden="true" />;
 }
