@@ -69,6 +69,7 @@ const sections: LegalSection[] = [
           <li><strong>WhatsApp</strong> — for chat and enquiry messages.</li>
           <li><strong>Google Maps</strong> — for the studio location map and directions.</li>
           <li><strong>Google Fonts</strong> — for website typography.</li>
+          <li><strong>Google Analytics and Google Ads</strong> — to understand website usage and measure our advertising.</li>
           <li><strong>Instagram, Facebook, YouTube and Pinterest</strong> — when you follow links to our social pages.</li>
         </ul>
         <p>Each of these services is governed by its own privacy policy.</p>
@@ -79,8 +80,15 @@ const sections: LegalSection[] = [
     heading: 'Cookies',
     body: (
       <p>
-        This website does not use advertising or analytics cookies. Embedded third-party services (such as Google Maps)
-        may set their own cookies when they load.
+        This website uses Google Analytics, which sets cookies to help us understand how visitors use the site—for
+        example, which pages are viewed and when an enquiry form is submitted or a WhatsApp or phone link is clicked. We
+        also use this information to measure the effectiveness of our Google advertising. This data is collected by
+        Google in aggregated form and does not include the details you enter in our forms. You can block or delete these
+        cookies in your browser settings, or opt out using the{' '}
+        <a className="text-link" href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noreferrer">
+          Google Analytics opt-out browser add-on
+        </a>
+        . Embedded third-party services (such as Google Maps) may set their own cookies when they load.
       </p>
     ),
   },
@@ -129,7 +137,7 @@ export default function PrivacyPolicy() {
     <LegalPage
       eyebrow="Legal"
       title="Privacy Policy"
-      updated="4 October 2026"
+      updated="29 November 2026"
       intro={
         <p>
           Your privacy matters to us. This policy explains what information Wallvish Décor collects through this website,

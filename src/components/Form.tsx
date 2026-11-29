@@ -4,6 +4,7 @@ import check from '../assets/consultation/check.svg';
 import { buildEnquiryMessage, readFormFields } from '../data/enquiry';
 import { routes, whatsappLink } from '../data/site';
 import { Link } from 'react-router-dom';
+import { trackEvent } from '../analytics';
 
 type FieldProps = { label: string; required?: boolean; children: ReactNode };
 
@@ -82,6 +83,9 @@ export function useEnquirySubmit(title: string) {
   const onSubmit = (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     const href = whatsappLink(buildEnquiryMessage(title, readFormFields(e.currentTarget)));
+    // onSubmit only runs once the browser's required-field validation passes, and the form is then replaced
+    // by the success box, so this fires once per successful submission.
+    trackEvent('ads_conversion_Form_1');
     window.open(href, '_blank', 'noopener');
     setWhatsappHref(href);
   };
