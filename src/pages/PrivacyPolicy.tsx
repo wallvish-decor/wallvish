@@ -68,7 +68,6 @@ const sections: LegalSection[] = [
         <ul>
           <li><strong>WhatsApp</strong> — for chat and enquiry messages.</li>
           <li><strong>Google Maps</strong> — for the studio location map and directions.</li>
-          <li><strong>Google Fonts</strong> — for website typography.</li>
           <li><strong>Google Analytics and Google Ads</strong> — to understand website usage and measure our advertising.</li>
           <li><strong>Instagram, Facebook, YouTube and Pinterest</strong> — when you follow links to our social pages.</li>
         </ul>

@@ -10,8 +10,8 @@ const data: ServiceData = {
     text: 'A refined flooring direction that brings convincing material expression and practical ease to contemporary residential and commercial interiors.',
   },
   overview: {
-    interior: a('interior.png'),
-    detail: a('material-detail.png'),
+    interior: a('interior.webp'),
+    detail: a('material-detail.webp'),
     eyebrow: 'Refined versatility',
     title: ['Practical by Nature.', 'Considered by Design.'],
     text: 'Vinyl flooring can support demanding rooms without slipping into a generic finish. The right tone, scale, texture and laying direction create a coherent architectural surface.',
@@ -22,8 +22,8 @@ const data: ServiceData = {
       title: ['Familiar Character,', 'Reinterpreted.'],
       text: 'Wood and stone references are selected for credible scale, quiet variation and a surface quality that works with the architecture.',
       stories: [
-        { title: 'Wood-Look Finishes', text: 'Balanced grain, muted knots and natural tonal movement bring warmth without an overly repeated appearance.', tag: 'Warm grain · quiet variation', image: a('image.png'), height: 560 },
-        { title: 'Stone-Look Finishes', text: 'Mineral tones and restrained veining create a calm base for kitchens, entries and contemporary shared spaces.', tag: 'Mineral calm · broad format', image: a('image-1.png'), height: 420 },
+        { title: 'Wood-Look Finishes', text: 'Balanced grain, muted knots and natural tonal movement bring warmth without an overly repeated appearance.', tag: 'Warm grain · quiet variation', image: a('image.webp'), height: 560 },
+        { title: 'Stone-Look Finishes', text: 'Mineral tones and restrained veining create a calm base for kitchens, entries and contemporary shared spaces.', tag: 'Mineral calm · broad format', image: a('image-1.webp'), height: 420 },
       ],
     },
     {
@@ -31,8 +31,8 @@ const data: ServiceData = {
       title: 'A Surface That Adapts.',
       text: 'The material direction changes with the pace, scale and visual identity of each interior.',
       stories: [
-        { title: 'Modern Residential Applications', text: 'A cohesive finish can flow through kitchens, living spaces and circulation while remaining easy to live with.', tag: 'Residential continuity', image: a('image-2.png'), height: 420 },
-        { title: 'Commercial Applications', text: 'Considered texture and pattern scale bring composure to offices, studios and guest-facing spaces.', tag: 'Commercial composure', image: a('image-3.png'), height: 560 },
+        { title: 'Modern Residential Applications', text: 'A cohesive finish can flow through kitchens, living spaces and circulation while remaining easy to live with.', tag: 'Residential continuity', image: a('image-2.webp'), height: 420 },
+        { title: 'Commercial Applications', text: 'Considered texture and pattern scale bring composure to offices, studios and guest-facing spaces.', tag: 'Commercial composure', image: a('image-3.webp'), height: 560 },
       ],
     },
   ],
@@ -40,7 +40,7 @@ const data: ServiceData = {
     eyebrow: 'Material characteristics',
     title: ['Designed Around', 'How the Room Lives.'],
     text: 'Selection considers the way the space is used, cleaned and experienced—alongside colour, pattern scale, surface texture and transitions.',
-    image: a('feature-image.png'),
+    image: a('feature-image.webp'),
     details: [
       { title: 'Surface Expression', text: 'Matte texture and controlled variation help the material feel visually settled.' },
       { title: 'Room Suitability', text: 'The selection responds to expected use and the practical needs of the space.' },
@@ -54,16 +54,16 @@ const data: ServiceData = {
     text: 'Different settings ask for different visual weight. We edit the material so it supports the room without becoming a retail-style feature.',
     rows: [
       [
-        { tag: 'Residential applications', title: 'Open-Plan Homes', text: 'A continuous wood-look direction can give shared spaces warmth and visual order.', image: a('image-4.png'), height: 410 },
-        { tag: 'Residential applications', title: 'Kitchens & Entries', text: 'Stone-look surfaces bring mineral calm to active areas and connect easily with cabinetry.', image: a('image-5.png'), height: 520 },
-        { tag: 'Commercial applications', title: 'Workplace Interiors', text: 'Muted, broad surfaces support concentration and a coherent professional atmosphere.', image: a('image-6.png'), height: 410 },
+        { tag: 'Residential applications', title: 'Open-Plan Homes', text: 'A continuous wood-look direction can give shared spaces warmth and visual order.', image: a('image-4.webp'), height: 410 },
+        { tag: 'Residential applications', title: 'Kitchens & Entries', text: 'Stone-look surfaces bring mineral calm to active areas and connect easily with cabinetry.', image: a('image-5.webp'), height: 520 },
+        { tag: 'Commercial applications', title: 'Workplace Interiors', text: 'Muted, broad surfaces support concentration and a coherent professional atmosphere.', image: a('image-6.webp'), height: 410 },
       ],
       [
-        { tag: 'Commercial applications', title: 'Guest-Facing Spaces', text: 'Material character can help define reception, meeting and hospitality-adjacent zones.', image: a('image-7.png'), height: 360 },
+        { tag: 'Commercial applications', title: 'Guest-Facing Spaces', text: 'Material character can help define reception, meeting and hospitality-adjacent zones.', image: a('image-7.webp'), height: 360 },
       ],
     ],
   },
-  gallery: ['gallery-image.png', 'gallery-image-1.png', 'gallery-image-2.png', 'gallery-image-3.png', 'gallery-image-4.png'].map(a),
+  gallery: ['gallery-image.webp', 'gallery-image-1.webp', 'gallery-image-2.webp', 'gallery-image-3.webp', 'gallery-image-4.webp'].map(a),
   processTitle: ['Planned for the Room.', 'Resolved at Every Edge.'],
   steps: [
     { title: 'Discover', text: 'We understand the setting, expected use, preferred mood and adjoining materials.' },

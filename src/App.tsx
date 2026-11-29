@@ -1,4 +1,4 @@
-import { Navigate, Route, Routes } from 'react-router-dom';
+import { Route, Routes } from 'react-router-dom';
 import { Layout } from './components/Layout';
 import { routes } from './data/site';
 import Home from './pages/Home';
@@ -17,6 +17,7 @@ import Contact from './pages/Contact';
 import Faq from './pages/Faq';
 import PrivacyPolicy from './pages/PrivacyPolicy';
 import TermsConditions from './pages/TermsConditions';
+import NotFound from './pages/NotFound';
 
 export default function App() {
   return (
@@ -38,7 +39,7 @@ export default function App() {
         <Route path={routes.faq} element={<Faq />} />
         <Route path={routes.privacy} element={<PrivacyPolicy />} />
         <Route path={routes.terms} element={<TermsConditions />} />
-        <Route path="*" element={<Navigate to={routes.home} replace />} />
+        <Route path="*" element={<NotFound />} />
       </Route>
     </Routes>
   );

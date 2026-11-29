@@ -16,35 +16,35 @@ const steps = [
     text: 'We begin with the room: how it is used, where light arrives, what already belongs and how you want the space to feel.',
     expect: 'A calm conversation about your rooms, priorities, visual references and practical needs.',
     role: 'Listen closely, clarify the brief and identify the decisions that will shape the project.',
-    image: a('step-1.png'),
+    image: a('step-1.webp'),
   },
   {
     title: 'Curate',
     text: 'A broad world of possibility is edited into a coherent group of patterns, fabrics, finishes and tones.',
     expect: 'A focused presentation that makes comparison clear without overwhelming you with options.',
     role: 'Connect colour, scale, tactility and suitability into one purposeful material direction.',
-    image: a('step-2.png'),
+    image: a('step-2.webp'),
   },
   {
     title: 'Measure',
     text: 'Every wall, opening, threshold and transition is considered in relation to the chosen direction.',
     expect: 'A careful on-site review of dimensions, existing conditions and important alignments.',
     role: 'Verify the measurements and spatial details needed to plan the work responsibly.',
-    image: a('step-3.png'),
+    image: a('step-3.webp'),
   },
   {
     title: 'Install',
     text: 'Materials are positioned, aligned and finished with close attention to the architecture around them.',
     expect: 'A clear installation plan, practical preparation guidance and considered activity in your space.',
     role: 'Coordinate the sequence and focus on joins, edges, fall, transitions and final alignment.',
-    image: asset('home/wooden-flooring.png'),
+    image: asset('home/wooden-flooring.webp'),
   },
   {
     title: 'Experience',
     text: 'The room settles into a new rhythm—light, pattern and material working together as intended.',
     expect: 'A final review of the completed composition and relevant care guidance for selected materials.',
     role: 'Walk through the result, answer practical questions and ensure the design reads as one whole.',
-    image: a('step-5.png'),
+    image: a('step-5.webp'),
   },
 ];
 
@@ -146,7 +146,7 @@ export default function OurProcess() {
 
       <section className="section process-closing">
         <div className="split" style={{ gap: 90 }}>
-          <Media src={a('closing.png')} alt="A finished, calm interior where every material feels resolved" height={540} mobileHeight={360} width={620} />
+          <Media src={a('closing.webp')} alt="A finished, calm interior where every material feels resolved" height={540} mobileHeight={360} width={620} />
           <div className="split__copy">
             <SectionIntro
               eyebrow="The final perspective"

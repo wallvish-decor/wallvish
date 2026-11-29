@@ -8,19 +8,21 @@ import { ImageCard, Media } from '../components/Media';
 import { SectionIntro } from '../components/SectionIntro';
 import { vars } from '../components/vars';
 import { asset } from '../data/assets';
+import { routes } from '../data/site';
+import { Link } from 'react-router-dom';
 import './CustomizedWallpaper.css';
 
 const a = (f: string) => asset(`customized-wallpaper/${f}`);
 
 const featured = [
-  { title: 'Bespoke Murals', text: 'Room-scale landscapes and scenes composed around architecture.', image: a('editorial-image.png') },
-  { title: 'Personalized Artwork', text: 'Photographs, drawings and meaningful imagery transformed for the wall.', image: a('editorial-image-1.png') },
+  { title: 'Bespoke Murals', text: 'Room-scale landscapes and scenes composed around architecture.', image: a('editorial-image.webp') },
+  { title: 'Personalized Artwork', text: 'Photographs, drawings and meaningful imagery transformed for the wall.', image: a('editorial-image-1.webp') },
 ];
 
 const directions = [
-  { title: 'Nature-Inspired Designs', text: 'Botanical, forest and landscape narratives with immersive depth.', image: a('editorial-image-2.png') },
-  { title: 'Abstract & Contemporary Designs', text: 'Painterly gesture, geometry and layered colour for modern rooms.', image: a('editorial-image-3.png') },
-  { title: 'Children’s Room Themes', text: 'Imaginative, age-considered worlds designed with calm and wonder.', image: a('editorial-image-4.png') },
+  { title: 'Nature-Inspired Designs', text: 'Botanical, forest and landscape narratives with immersive depth.', image: a('editorial-image-2.webp') },
+  { title: 'Abstract & Contemporary Designs', text: 'Painterly gesture, geometry and layered colour for modern rooms.', image: a('editorial-image-3.webp') },
+  { title: 'Children’s Room Themes', text: 'Imaginative, age-considered worlds designed with calm and wonder.', image: a('editorial-image-4.webp') },
 ];
 
 const featureWall = [
@@ -45,13 +47,13 @@ const process = [
 
 const gallery = [
   [
-    { title: 'A painterly horizon', image: a('image-6.png'), height: 520 },
-    { title: 'Botanical immersion', image: a('image-7.png'), height: 650 },
-    { title: 'Soft geometry', image: a('image-8.png'), height: 430 },
+    { title: 'A painterly horizon', image: a('image-6.webp'), height: 520 },
+    { title: 'Botanical immersion', image: a('image-7.webp'), height: 650 },
+    { title: 'Soft geometry', image: a('image-8.webp'), height: 430 },
   ],
   [
-    { title: 'A child’s imagined forest', image: a('image-9.png'), height: 410 },
-    { title: 'Monochrome memory', image: a('image-1-0.png'), height: 410 },
+    { title: 'A child’s imagined forest', image: a('image-9.webp'), height: 410 },
+    { title: 'Monochrome memory', image: a('image-1-0.webp'), height: 410 },
   ],
 ];
 
@@ -113,7 +115,13 @@ function EnquiryForm() {
             <input type="radio" name="reference" value="Not yet" /> Not yet
           </label>
         </div>
-        <p className="form-note">Submitting opens WhatsApp with your details—you can attach reference images right in the chat.</p>
+        <p className="form-note">
+          Submitting opens WhatsApp with your details—you can attach reference images right in the chat. See our{' '}
+          <Link to={routes.privacy} className="consent__link">
+            Privacy Policy
+          </Link>
+          .
+        </p>
       </fieldset>
       <Button type="submit" className="cw-form__submit">
         Send Design Enquiry
@@ -158,10 +166,10 @@ export default function CustomizedWallpaper() {
             style={vars({ '--main-w': '71.25%', '--detail-w': '28.75%', '--main-h': '100%', '--detail-h': '47.7%' })}
           >
             <div className="editorial-pair__main">
-              <img src={asset('home/custom-wallpaper.png')} alt="Immersive landscape mural wrapping a living room wall" loading="lazy" />
+              <img src={asset('home/custom-wallpaper.webp')} alt="Immersive landscape mural wrapping a living room wall" loading="lazy" />
             </div>
             <div className="editorial-pair__detail cw-definition__detail">
-              <img src={a('surface-detail.png')} alt="Close-up of the printed wallpaper surface" loading="lazy" />
+              <img src={a('surface-detail.webp')} alt="Close-up of the printed wallpaper surface" loading="lazy" />
             </div>
           </div>
         </div>
@@ -197,7 +205,7 @@ export default function CustomizedWallpaper() {
 
       {/* Luxury feature walls */}
       <section className="band cw-feature-wall" style={vars({ '--band-h': '720px' })}>
-        <Media src={a('feature-wall-image.png')} alt="Luxury feature wall anchoring a living room" padding={26} className="band__media">
+        <Media src={a('feature-wall-image.webp')} alt="Luxury feature wall anchoring a living room" padding={26} className="band__media">
           <span className="media__label">Illustrative design concept</span>
         </Media>
         <div className="band__panel bg-navy tone-dark" style={vars({ '--panel-w': '520px', '--panel-pad': '105px 70px 90px' })}>
@@ -293,8 +301,8 @@ export default function CustomizedWallpaper() {
         />
         <div className="comparison" style={vars({ '--cmp-pad': '20px' })}>
           {[
-            { label: 'Before', image: a('comparison-state.png'), alt: 'Before: the room with a plain wall' },
-            { label: 'After', image: a('comparison-state-1.png'), alt: 'After: the same room with a custom mural' },
+            { label: 'Before', image: a('comparison-state.webp'), alt: 'Before: the room with a plain wall' },
+            { label: 'After', image: a('comparison-state-1.webp'), alt: 'After: the same room with a custom mural' },
           ].map((s) => (
             <Media key={s.label} src={s.image} alt={s.alt} padding={20}>
               <span className="comparison__label">{s.label}</span>
@@ -322,7 +330,7 @@ export default function CustomizedWallpaper() {
               text="Tell us what you imagine for the wall. This is a design enquiry—our studio will continue the conversation with you."
               width={430}
             />
-            <Media src={a('inspiration-table.png')} alt="Inspiration images and samples laid out on a table" height={310} mobileHeight={240} rounded />
+            <Media src={a('inspiration-table.webp')} alt="Inspiration images and samples laid out on a table" height={310} mobileHeight={240} rounded />
           </div>
           <EnquiryForm />
         </div>

@@ -38,9 +38,9 @@ const materials = [
 ];
 
 const related = [
-  { title: 'Softly Framed Light', image: a('related-1.png') },
-  { title: 'A Quiet Oak Residence', image: a('related-2.png') },
-  { title: 'The Collected Dining Room', image: a('related-3.png') },
+  { title: 'Softly Framed Light', image: a('related-1.webp') },
+  { title: 'A Quiet Oak Residence', image: a('related-2.webp') },
+  { title: 'The Collected Dining Room', image: a('related-3.webp') },
 ];
 
 export default function ProjectDetail() {
@@ -99,7 +99,7 @@ export default function ProjectDetail() {
         </ol>
       </section>
 
-      <Media src={a('full-project.png')} alt="Full view of the botanical bedroom concept" height={760} mobileHeight={440} padding={24}>
+      <Media src={a('full-project.webp')} alt="Full view of the botanical bedroom concept" height={760} mobileHeight={440} padding={24}>
         <Label />
       </Media>
 
@@ -129,18 +129,18 @@ export default function ProjectDetail() {
 
       <section className="section pd-details">
         <div className="grid" style={vars({ '--cols': 2, '--gap': '24px' })}>
-          <Media src={a('detail-1.png')} alt="Botanical wallpaper detail" height={560} mobileHeight={360}>
+          <Media src={a('detail-1.webp')} alt="Botanical wallpaper detail" height={560} mobileHeight={360}>
             <Label />
           </Media>
-          <Media src={a('detail-2.png')} alt="Curtain fabric detail" height={560} mobileHeight={360}>
+          <Media src={a('detail-2.webp')} alt="Curtain fabric detail" height={560} mobileHeight={360}>
             <Label />
           </Media>
         </div>
         <div className="grid" style={vars({ '--cols': 2, '--gap': '24px' })}>
-          <Media src={a('detail-3.png')} alt="Pale timber floor detail" height={420} mobileHeight={300}>
+          <Media src={a('detail-3.webp')} alt="Pale timber floor detail" height={420} mobileHeight={300}>
             <Label />
           </Media>
-          <Media src={a('detail-4.png')} alt="Bedside textile detail" height={420} mobileHeight={300}>
+          <Media src={a('detail-4.webp')} alt="Bedside textile detail" height={420} mobileHeight={300}>
             <Label />
           </Media>
         </div>
@@ -153,10 +153,10 @@ export default function ProjectDetail() {
           text="An illustrative transformation sequence showing how the same architecture might change through pattern, textile and light."
         />
         <div className="comparison" style={vars({ '--cmp-h': '620px', '--cmp-gap': '6px' })}>
-          <Media src={asset('home/before.png')} alt="Before: the bedroom with plain walls" padding={18}>
+          <Media src={asset('home/before.webp')} alt="Before: the bedroom with plain walls" padding={18}>
             <span className="concept-label">Before · illustrative concept</span>
           </Media>
-          <Media src={a('final-concept.png')} alt="Final: the bedroom with a botanical mural and curtains" padding={18}>
+          <Media src={a('final-concept.webp')} alt="Final: the bedroom with a botanical mural and curtains" padding={18}>
             <span className="concept-label">Final · illustrative concept</span>
           </Media>
         </div>

@@ -1,5 +1,5 @@
 import type { CSSProperties } from 'react';
-import calloutImg from '../assets/home/consultation-callout.png';
+import calloutImg from '../assets/home/consultation-callout.webp';
 import { booking, contact, routes } from '../data/site';
 import { Button, ButtonGroup } from './Button';
 

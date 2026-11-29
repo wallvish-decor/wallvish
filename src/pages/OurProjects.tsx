@@ -11,7 +11,7 @@ import './OurProjects.css';
 
 type Project = { title: string; sector: 'Residential' | 'Commercial'; room: string; solutions: string[]; image: string; height: number };
 
-const p = (n: number) => asset(`our-projects/project-${n}.png`);
+const p = (n: number) => asset(`our-projects/project-${n}.webp`);
 
 // Order follows the design's three columns (3 · 2 · 2).
 export const projects: Project[] = [

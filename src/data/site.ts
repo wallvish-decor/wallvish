@@ -1,28 +1,12 @@
-import customWallpaperImg from '../assets/home/custom-wallpaper.png';
-import curtainsImg from '../assets/home/curtains.png';
-import standardWallpapersImg from '../assets/home/material-detail.png';
-import windowBlindsImg from '../assets/home/window-blinds.png';
-import woodenFlooringImg from '../assets/home/wooden-flooring.png';
-import vinylFlooringImg from '../assets/home/vinyl-flooring.png';
+import customWallpaperImg from '../assets/home/custom-wallpaper.webp';
+import curtainsImg from '../assets/home/curtains.webp';
+import standardWallpapersImg from '../assets/home/material-detail.webp';
+import windowBlindsImg from '../assets/home/window-blinds.webp';
+import woodenFlooringImg from '../assets/home/wooden-flooring.webp';
+import vinylFlooringImg from '../assets/home/vinyl-flooring.webp';
+import { routes } from './routes';
 
-export const routes = {
-  home: '/',
-  story: '/our-story',
-  customWallpaper: '/solutions/customized-wallpaper',
-  standardWallpapers: '/solutions/standard-wallpapers',
-  curtains: '/solutions/curtains',
-  blinds: '/solutions/window-blinds',
-  woodenFlooring: '/solutions/wooden-flooring',
-  vinylFlooring: '/solutions/vinyl-flooring',
-  projects: '/our-projects',
-  projectDetail: '/our-projects/bespoke-botanical-bedroom',
-  process: '/our-process',
-  consultation: '/design-consultation',
-  contact: '/contact',
-  faq: '/faq',
-  privacy: '/privacy-policy',
-  terms: '/terms-and-conditions',
-} as const;
+export { routes };
 
 /** Every appointment CTA lands directly on the booking form. */
 export const booking = { label: 'Book an Appointment', href: `${routes.consultation}#enquiry` } as const;

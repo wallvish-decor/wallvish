@@ -14,22 +14,22 @@ import './Curtains.css';
 const a = (f: string) => asset(`curtains/${f}`);
 
 const types = [
-  { title: 'Sheer Curtains', text: 'Diffuse daylight into a soft, luminous atmosphere while preserving an airy sense of openness.', image: a('editorial-image.png') },
-  { title: 'Blackout Curtains', text: 'Create deeper privacy and a restful visual calm with beautifully weighted fabric.', image: a('editorial-image-1.png') },
-  { title: 'Layered Curtains', text: 'Combine sheers and heavier drapery for a responsive composition from day to night.', image: a('editorial-image-2.png') },
+  { title: 'Sheer Curtains', text: 'Diffuse daylight into a soft, luminous atmosphere while preserving an airy sense of openness.', image: a('editorial-image.webp') },
+  { title: 'Blackout Curtains', text: 'Create deeper privacy and a restful visual calm with beautifully weighted fabric.', image: a('editorial-image-1.webp') },
+  { title: 'Layered Curtains', text: 'Combine sheers and heavier drapery for a responsive composition from day to night.', image: a('editorial-image-2.webp') },
 ];
 
 const headings = [
-  { title: 'Eyelet Curtains', text: 'Clean, even waves with a relaxed contemporary expression.', image: a('editorial-image-3.png') },
-  { title: 'Pleated Curtains', text: 'Tailored rhythm and graceful fullness for a refined architectural finish.', image: a('editorial-image-4.png') },
+  { title: 'Eyelet Curtains', text: 'Clean, even waves with a relaxed contemporary expression.', image: a('editorial-image-3.webp') },
+  { title: 'Pleated Curtains', text: 'Tailored rhythm and graceful fullness for a refined architectural finish.', image: a('editorial-image-4.webp') },
 ];
 
 const fabrics = [
-  { name: 'Airy linen', mood: 'Light · relaxed · luminous', image: a('fabric-swatch.png') },
-  { name: 'Soft texture', mood: 'Warm · tactile · quiet', image: a('fabric-swatch-1.png') },
-  { name: 'Weighted neutral', mood: 'Grounded · private · calm', image: a('fabric-swatch-2.png') },
-  { name: 'Deep accent', mood: 'Dramatic · tailored · enveloping', image: a('fabric-swatch-3.png') },
-  { name: 'Muted colour', mood: 'Fresh · composed · individual', image: a('fabric-swatch-4.png') },
+  { name: 'Airy linen', mood: 'Light · relaxed · luminous', image: a('fabric-swatch.webp') },
+  { name: 'Soft texture', mood: 'Warm · tactile · quiet', image: a('fabric-swatch-1.webp') },
+  { name: 'Weighted neutral', mood: 'Grounded · private · calm', image: a('fabric-swatch-2.webp') },
+  { name: 'Deep accent', mood: 'Dramatic · tailored · enveloping', image: a('fabric-swatch-3.webp') },
+  { name: 'Muted colour', mood: 'Fresh · composed · individual', image: a('fabric-swatch-4.webp') },
 ];
 
 const treatments = [
@@ -98,10 +98,10 @@ export default function Curtains() {
             style={vars({ '--main-w': '69.6%', '--detail-w': '30.4%', '--main-h': '100%', '--detail-h': '52%' })}
           >
             <div className="editorial-pair__main">
-              <img src={asset('home/curtains.png')} alt="Full-height linen curtains framing a bright window" loading="lazy" />
+              <img src={asset('home/curtains.webp')} alt="Full-height linen curtains framing a bright window" loading="lazy" />
             </div>
             <div className="editorial-pair__detail curtains-intro__detail">
-              <img src={a('fabric-fold-detail.png')} alt="Close-up of soft curtain fabric folds" loading="lazy" />
+              <img src={a('fabric-fold-detail.webp')} alt="Close-up of soft curtain fabric folds" loading="lazy" />
             </div>
           </div>
         </div>
@@ -157,7 +157,7 @@ export default function Curtains() {
           text="The best composition responds to what the room needs to feel like, hour by hour."
         />
         <div className="curtains-room">
-          <Media src={a('editorial-image-5.png')} alt="Living room with layered sheers and drapery" rounded className="curtains-room__image" />
+          <Media src={a('editorial-image-5.webp')} alt="Living room with layered sheers and drapery" rounded className="curtains-room__image" />
           <div className="curtains-room__copy">
             <p className="service-tag">Living room styling</p>
             <h3 className="curtains-room__title">Let Daylight Become Part of the Interior.</h3>
@@ -178,7 +178,7 @@ export default function Curtains() {
             </p>
             <Button to={routes.consultation}>Discuss Bedroom Curtains</Button>
           </div>
-          <Media src={a('editorial-image-6.png')} alt="Bedroom with blackout curtains and soft sheers" rounded className="curtains-room__image" />
+          <Media src={a('editorial-image-6.webp')} alt="Bedroom with blackout curtains and soft sheers" rounded className="curtains-room__image" />
         </div>
       </section>
 
@@ -193,7 +193,7 @@ export default function Curtains() {
           />
           <InfoList items={treatments} />
         </div>
-        <Media src={a('contemporary-treatment.png')} alt="Ceiling-mounted wall-to-wall drapery in a contemporary room" rounded className="band__media" />
+        <Media src={a('contemporary-treatment.webp')} alt="Ceiling-mounted wall-to-wall drapery in a contemporary room" rounded className="band__media" />
       </section>
 
       {/* Fabric exploration */}
@@ -231,9 +231,9 @@ export default function Curtains() {
           ))}
         </div>
         <div className="grid" style={vars({ '--cols': 3, '--gap': '18px' })}>
-          <Media src={a('sheer-weave.png')} alt="Sheer weave catching daylight" height={260} mobileHeight={240} />
-          <Media src={a('drape-fold.png')} alt="Weighted drape fold" height={260} mobileHeight={240} />
-          <Media src={a('layered-textiles.png')} alt="Layered curtain textiles" height={260} mobileHeight={240} />
+          <Media src={a('sheer-weave.webp')} alt="Sheer weave catching daylight" height={260} mobileHeight={240} />
+          <Media src={a('drape-fold.webp')} alt="Weighted drape fold" height={260} mobileHeight={240} />
+          <Media src={a('layered-textiles.webp')} alt="Layered curtain textiles" height={260} mobileHeight={240} />
         </div>
       </section>
 
@@ -274,7 +274,7 @@ export default function Curtains() {
           text="The design is completed through careful fitting, alignment and final dressing."
         />
         <InfoList items={installation} layout="row" />
-        <Media src={a('curtain-installation.png')} alt="Curtains being dressed after installation" height={470} mobileHeight={300} rounded />
+        <Media src={a('curtain-installation.webp')} alt="Curtains being dressed after installation" height={470} mobileHeight={300} rounded />
       </section>
 
       {/* FAQ */}

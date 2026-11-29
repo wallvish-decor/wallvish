@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { Link, NavLink, useLocation } from 'react-router-dom';
-import logo from '../assets/shared/logo.png';
+import logo from '../assets/shared/logo.webp';
 import menuIcon from '../assets/shared/menu.svg';
 import closeIcon from '../assets/shared/x.svg';
 import phoneIcon from '../assets/shared/phone.svg';

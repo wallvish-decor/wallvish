@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import logo from '../assets/shared/logo-light.png';
+import logo from '../assets/shared/logo-light.webp';
 import { contact, routes, solutionLinks } from '../data/site';
 import { SocialLinks } from './SocialLinks';
 import './Footer.css';
@@ -63,7 +63,8 @@ export function Footer() {
       </div>
 
       <div className="footer__legal">
-        <p>© {new Date().getFullYear()} WALLVISH DÉCOR. All rights reserved.</p>
+        {/* Year is prerendered at build time; don't treat a New Year rollover as a hydration error. */}
+        <p suppressHydrationWarning>© {new Date().getFullYear()} WALLVISH DÉCOR. All rights reserved.</p>
         <nav className="footer__legal-links" aria-label="Legal">
           <Link to={routes.privacy}>Privacy Policy</Link>
           <Link to={routes.terms}>Terms &amp; Conditions</Link>

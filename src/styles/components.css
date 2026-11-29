@@ -218,6 +218,31 @@
   color: var(--midnight);
 }
 
+/* ---------- Mobile contact strip (above the header; scrolls away) ---------- */
+.contact-strip {
+  display: none;
+}
+
+@media (max-width: 1199px) {
+  .contact-strip {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    height: 34px;
+    padding: 0 var(--gutter);
+    background: var(--midnight);
+    color: var(--beige);
+    font-size: 11px;
+    white-space: nowrap;
+  }
+
+  .contact-strip__phone {
+    font-weight: 700;
+    color: var(--turquoise);
+  }
+}
+
 /* ---------- Mobile sticky consultation + floating WhatsApp ---------- */
 .sticky-consultation {
   display: none;

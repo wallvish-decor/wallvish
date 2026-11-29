@@ -1,7 +1,8 @@
-import { useEffect } from 'react';
+import { useEffect, useLayoutEffect } from 'react';
 import { Link, Outlet, useLocation } from 'react-router-dom';
 import whatsappIcon from '../assets/shared/message-circle.svg';
-import { booking, navLinks, routes, solutionLinks, whatsappLink } from '../data/site';
+import { canonicalUrl, notFoundMeta, pageMeta, type PageMeta } from '../data/seo';
+import { booking, contact, navLinks, routes, solutionLinks, whatsappLink } from '../data/site';
 import { ChatWidget } from './ChatWidget';
 import { Footer } from './Footer';
 import { Header } from './Header';
@@ -23,6 +24,33 @@ function ScrollManager() {
   return null;
 }
 
+/** Keep <title>, meta description, canonical and noindex in step with the route on client-side navigation. */
+function PageHead() {
+  const { pathname } = useLocation();
+  // Layout effect so the title is already updated when GA4 records the history-change page_view.
+  useLayoutEffect(() => {
+    const path = pathname.length > 1 ? pathname.replace(/\/+$/, '') : pathname;
+    const known = (pageMeta as Record<string, PageMeta | undefined>)[path];
+    const meta = known ?? notFoundMeta;
+    document.title = meta.title;
+    document.querySelector('meta[name="description"]')?.setAttribute('content', meta.description);
+    setHeadTag('link[rel="canonical"]', known && { rel: 'canonical', href: canonicalUrl(path) });
+    setHeadTag('meta[name="robots"]', !known && { name: 'robots', content: 'noindex' });
+  }, [pathname]);
+  return null;
+}
+
+/** Create/update a <head> tag with these attributes, or remove it when attrs is falsy. */
+function setHeadTag(selector: string, attrs: Record<string, string> | false | undefined) {
+  let el = document.head.querySelector(selector);
+  if (!attrs) return el?.remove();
+  if (!el) {
+    el = document.createElement(selector.startsWith('link') ? 'link' : 'meta');
+    document.head.appendChild(el);
+  }
+  for (const [k, v] of Object.entries(attrs)) el.setAttribute(k, v);
+}
+
 /** WhatsApp greeting that mentions the solution/page the visitor is looking at. */
 function useWhatsappHref() {
   const { pathname } = useLocation();
@@ -37,9 +65,16 @@ export function Layout() {
   return (
     <>
       <ScrollManager />
+      <PageHead />
       <a className="skip-link" href="#main">
         Skip to content
       </a>
+      <div className="contact-strip">
+        <span>Wallvish Décor · Bengaluru</span>
+        <a className="contact-strip__phone" href={contact.phoneHref}>
+          Call {contact.phone}
+        </a>
+      </div>
       <Header />
       <main id="main">
         <Outlet />

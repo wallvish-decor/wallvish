@@ -10,8 +10,8 @@ const data: ServiceData = {
     text: 'Warm timber underfoot, selected for the way grain, light and furniture come together across the whole interior.',
   },
   overview: {
-    interior: a('interior.png'),
-    detail: a('material-detail.png'),
+    interior: a('interior.webp'),
+    detail: a('material-detail.webp'),
     eyebrow: 'Natural foundation',
     title: ['The Surface That Holds', 'the Whole Room.'],
     text: 'Wooden flooring brings continuity, tactility and warmth. We look beyond a sample to understand how plank tone, grain and direction will sit with daylight, joinery, upholstery and movement.',
@@ -22,8 +22,8 @@ const data: ServiceData = {
       title: 'From Pale and Airy to Richly Grounded.',
       text: 'Tone is read alongside wall colour, furniture and the temperature of natural light—not as an isolated swatch.',
       stories: [
-        { title: 'Light Oak Aesthetic', text: 'Pale, softly grained boards amplify daylight and bring a calm, open quality to contemporary interiors.', tag: 'Open grain · luminous tone', image: a('image.png'), height: 560 },
-        { title: 'Natural Wood Tones', text: 'Honeyed and mid-tone woods offer a more grounded warmth, balancing stone, fabric and painted joinery.', tag: 'Balanced warmth · tactile depth', image: a('image-1.png'), height: 420 },
+        { title: 'Light Oak Aesthetic', text: 'Pale, softly grained boards amplify daylight and bring a calm, open quality to contemporary interiors.', tag: 'Open grain · luminous tone', image: a('image.webp'), height: 560 },
+        { title: 'Natural Wood Tones', text: 'Honeyed and mid-tone woods offer a more grounded warmth, balancing stone, fabric and painted joinery.', tag: 'Balanced warmth · tactile depth', image: a('image-1.webp'), height: 420 },
       ],
     },
     {
@@ -31,9 +31,9 @@ const data: ServiceData = {
       title: ['Floor, Light and Furniture', 'in One Composition.'],
       text: 'Board direction, room proportions and furniture placement shape how the surface leads the eye.',
       stories: [
-        { title: 'Contemporary Interior Applications', text: 'Long visual runs can connect open-plan areas while subtle grain prevents expansive floors from feeling flat.', tag: 'Continuity · architectural flow', image: a('image-2.png'), height: 420 },
-        { title: 'Bedroom Flooring', text: 'Wood introduces warmth and tactile calm beneath layered textiles, helping the bedroom feel settled and quiet.', tag: 'Warmth · restful texture', image: a('image-3.png'), height: 560 },
-        { title: 'Living Room Flooring', text: 'The floor becomes a calm field beneath seating, rugs and art, setting the tonal foundation for the whole room.', tag: 'Foundation · lived-in balance', image: a('image-4.png'), height: 420 },
+        { title: 'Contemporary Interior Applications', text: 'Long visual runs can connect open-plan areas while subtle grain prevents expansive floors from feeling flat.', tag: 'Continuity · architectural flow', image: a('image-2.webp'), height: 420 },
+        { title: 'Bedroom Flooring', text: 'Wood introduces warmth and tactile calm beneath layered textiles, helping the bedroom feel settled and quiet.', tag: 'Warmth · restful texture', image: a('image-3.webp'), height: 560 },
+        { title: 'Living Room Flooring', text: 'The floor becomes a calm field beneath seating, rugs and art, setting the tonal foundation for the whole room.', tag: 'Foundation · lived-in balance', image: a('image-4.webp'), height: 420 },
       ],
     },
   ],
@@ -41,7 +41,7 @@ const data: ServiceData = {
     eyebrow: 'Material and finish selection',
     title: ['Grain You Can See.', 'Warmth You Can Feel.'],
     text: 'Samples are considered in real light and at useful scale, with attention to grain variation, surface sheen, plank proportion and the transitions to adjoining materials.',
-    image: a('feature-image.png'),
+    image: a('feature-image.webp'),
     details: [
       { title: 'Grain Character', text: 'From quiet, even movement to more expressive knots and natural variation.' },
       { title: 'Tone and Undertone', text: 'Read against walls, joinery and textiles to support one coherent palette.' },
@@ -55,13 +55,13 @@ const data: ServiceData = {
     text: 'A wooden floor can connect very different rooms while taking on a distinct expression in each—from bright shared spaces to quiet bedrooms.',
     rows: [
       [
-        { tag: 'Shared spaces', title: 'Open Living', text: 'Continuous boards create visual calm across lounging, dining and circulation zones.', image: a('image-5.png'), height: 410 },
-        { tag: 'Private spaces', title: 'Quiet Bedrooms', text: 'Timber works with rugs and textiles to create warmth without visual heaviness.', image: a('image-6.png'), height: 520 },
-        { tag: 'Composition detail', title: 'Furniture & Grain', text: 'The movement of the timber is balanced with furniture silhouettes and rug placement.', image: a('image-7.png'), height: 410 },
+        { tag: 'Shared spaces', title: 'Open Living', text: 'Continuous boards create visual calm across lounging, dining and circulation zones.', image: a('image-5.webp'), height: 410 },
+        { tag: 'Private spaces', title: 'Quiet Bedrooms', text: 'Timber works with rugs and textiles to create warmth without visual heaviness.', image: a('image-6.webp'), height: 520 },
+        { tag: 'Composition detail', title: 'Furniture & Grain', text: 'The movement of the timber is balanced with furniture silhouettes and rug placement.', image: a('image-7.webp'), height: 410 },
       ],
     ],
   },
-  gallery: ['gallery-image.png', 'gallery-image-1.png', 'gallery-image-2.png', 'gallery-image-3.png', 'gallery-image-4.png'].map(a),
+  gallery: ['gallery-image.webp', 'gallery-image-1.webp', 'gallery-image-2.webp', 'gallery-image-3.webp', 'gallery-image-4.webp'].map(a),
   processTitle: ['A Grounded Path', 'to Installation.'],
   steps: [
     { title: 'Understand', text: 'We review room use, existing finishes, natural light and the desired mood.' },

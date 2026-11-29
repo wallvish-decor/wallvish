@@ -149,7 +149,7 @@ export default function DesignConsultation() {
               text="Share as much as is useful today—rough details are fine, and no payment is requested here."
               width={420}
             />
-            <Media src={asset('home/material-detail.png')} alt="Close-up of fabric and wallpaper samples" height={400} mobileHeight={260} />
+            <Media src={asset('home/material-detail.webp')} alt="Close-up of fabric and wallpaper samples" height={400} mobileHeight={260} />
             <div className="consult-alt bg-beige">
               <p className="consult-alt__title">Prefer to begin another way?</p>
               <p className="caption">Call the studio directly, or open WhatsApp when a written conversation feels easier.</p>

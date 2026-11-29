@@ -26,7 +26,7 @@ const sections: Section[] = [
     eyebrow: '01 · Wall surfaces',
     title: 'Wallpapers, Bespoke and Curated',
     text: 'Questions about artwork, references, scale and selecting from an existing collection.',
-    image: asset('home/material-detail.png'),
+    image: asset('home/material-detail.webp'),
     imageSide: 'left',
     bg: 'bg-ivory',
     items: [
@@ -41,7 +41,7 @@ const sections: Section[] = [
     eyebrow: '02 · Window styling',
     title: 'Curtains and Window Blinds',
     text: 'Guidance around fabric exploration, privacy, light and combining categories.',
-    image: asset('home/window-blinds.png'),
+    image: asset('home/window-blinds.webp'),
     imageSide: 'right',
     bg: 'bg-beige',
     items: [
@@ -55,7 +55,7 @@ const sections: Section[] = [
     eyebrow: '03 · Underfoot',
     title: 'Wooden and Vinyl Flooring',
     text: 'An editorial overview of material direction, rooms and care considerations.',
-    image: asset('home/wooden-flooring.png'),
+    image: asset('home/wooden-flooring.webp'),
     imageSide: 'left',
     bg: 'bg-ivory',
     items: [
@@ -157,7 +157,7 @@ export default function Faq() {
       {!filtering && (
         <section className="section">
           <div className="split" style={vars({ '--split-gap': '80px' })}>
-            <Media src={asset('home/curtains.png')} alt="Layered curtains in soft daylight" height={520} mobileHeight={320} width={560} />
+            <Media src={asset('home/curtains.webp')} alt="Layered curtains in soft daylight" height={520} mobileHeight={320} width={560} />
             <div className="split__copy">
               <SectionIntro
                 eyebrow="A useful starting point"

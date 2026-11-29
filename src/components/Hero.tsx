@@ -1,18 +1,38 @@
-import type { CSSProperties, ReactNode } from 'react';
+import { useEffect, useRef, type CSSProperties, type ReactNode } from 'react';
 import { StickyConsultation } from './Layout';
 import { TitleLines } from './SectionIntro';
 
 const videos = import.meta.glob('../assets/videos/*.mp4', { eager: true, import: 'default' }) as Record<string, string>;
+const posters = import.meta.glob('../assets/videos/*-poster.webp', { eager: true, import: 'default' }) as Record<string, string>;
 
 /**
  * Background hero video. Uses src/assets/videos/<name>.mp4 when a page has its own video,
  * otherwise the shared src/assets/videos/default.mp4. To give a page its own video, add <name>.mp4.
  */
 export function HeroVideo({ name }: { name: string }) {
-  const src = videos[`../assets/videos/${name}.mp4`] ?? videos['../assets/videos/default.mp4'];
+  const own = videos[`../assets/videos/${name}.mp4`];
+  const src = own ?? videos['../assets/videos/default.mp4'];
   if (!src) throw new Error('Missing hero video: add src/assets/videos/default.mp4');
-  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  return <video className="hero-video" src={src} autoPlay={!reduceMotion} muted loop playsInline preload="auto" aria-hidden="true" />;
+  // First-frame poster paints immediately (it's the mobile LCP) while the video loads.
+  const poster = posters[`../assets/videos/${own ? name : 'default'}-poster.webp`];
+  // Start playback in the browser (the HTML is prerendered, where the motion preference is unknown).
+  const ref = useRef<HTMLVideoElement>(null);
+  useEffect(() => {
+    if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) ref.current?.play().catch(() => {});
+  }, [src]);
+  return (
+    <video
+      ref={ref}
+      className="hero-video"
+      src={src}
+      poster={poster}
+      muted
+      loop
+      playsInline
+      preload="auto"
+      aria-hidden="true"
+    />
+  );
 }
 
 type Props = {
