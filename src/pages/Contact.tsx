@@ -66,7 +66,7 @@ function ContactDetail({ icon, label, value, href }: Detail) {
 }
 
 function ContactForm() {
-  const { sent, whatsappHref, onSubmit } = useEnquirySubmit('website enquiry');
+  const { sent, whatsappHref, onSubmit } = useEnquirySubmit('website enquiry', 'contact_enquiry');
   if (sent) return <FormSuccess whatsappHref={whatsappHref} />;
   return (
     <form className="bform" style={{ gap: 28 }} onSubmit={onSubmit}>

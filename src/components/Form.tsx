@@ -77,15 +77,16 @@ export function FormSuccess({ whatsappHref }: { whatsappHref: string }) {
 /**
  * Enquiry forms are delivered over WhatsApp: on submit we open a chat with the studio, prefilled with the form details.
  * ponytail: no backend; swap for an API/CRM post if the studio wants enquiries stored server-side.
+ * @param formName sent as the GA4 `form_name` parameter of ads_conversion_Form_1
  */
-export function useEnquirySubmit(title: string) {
+export function useEnquirySubmit(title: string, formName: string) {
   const [whatsappHref, setWhatsappHref] = useState<string | null>(null);
   const onSubmit = (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     const href = whatsappLink(buildEnquiryMessage(title, readFormFields(e.currentTarget)));
     // onSubmit only runs once the browser's required-field validation passes, and the form is then replaced
     // by the success box, so this fires once per successful submission.
-    trackEvent('ads_conversion_Form_1');
+    trackEvent('ads_conversion_Form_1', { form_name: formName });
     window.open(href, '_blank', 'noopener');
     setWhatsappHref(href);
   };

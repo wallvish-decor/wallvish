@@ -67,7 +67,7 @@ const faq = [
 ];
 
 function EnquiryForm() {
-  const { sent, whatsappHref, onSubmit } = useEnquirySubmit('customized wallpaper design enquiry');
+  const { sent, whatsappHref, onSubmit } = useEnquirySubmit('customized wallpaper design enquiry', 'wallpaper_enquiry');
   if (sent) return <FormSuccess whatsappHref={whatsappHref} />;
 
   return (

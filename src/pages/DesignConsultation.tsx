@@ -24,7 +24,7 @@ const steps = [
 const services = ['Customized Wallpaper', 'Standard Wallpaper', 'Curtains', 'Window Blinds', 'Wooden Flooring', 'Vinyl Flooring', 'Multiple Services'];
 
 function ConsultationForm() {
-  const { sent, whatsappHref, onSubmit } = useEnquirySubmit('design consultation appointment request');
+  const { sent, whatsappHref, onSubmit } = useEnquirySubmit('design consultation appointment request', 'consultation_request');
   if (sent) return <FormSuccess whatsappHref={whatsappHref} />;
 
   return (
